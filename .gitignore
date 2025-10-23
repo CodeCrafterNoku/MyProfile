@@ -1,0 +1,23 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore build directories
+build/
+dist/
+node_modules/
+
+# Ignore cache directories
+.gradle/
+.cache/
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
