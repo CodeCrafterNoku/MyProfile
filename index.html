@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>My Portfolio</title>
     <link rel="stylesheet" type="text/css" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,
@@ -11,49 +13,68 @@
 </head>
 <body>
     <div class="hero">
+        <!-- Animated Background Elements -->
+        <div class="animated-bg">
+            <div class="floating-circles">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+            </div>
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+        
         <div class="slideshow-container">
             <div class="slide active">
                 <img src="assets/Noxie (4).jpeg" alt="Nokubonga Ngema">
             </div>
         </div>
         <nav>
-            <span class="logo">Portfo<span>lio</span></span></h2>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#quiz">Quiz</a></li>
-                <li><a href="#">Contact</a></li>
+            <span class="logo">Portfo<span>lio</span></span>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#" class="nav-link">Contact</a></li>
             </ul>
             <a href="assets/Nokubonga Ngema - CV.pdf" class="btn" download>Download CV</a>
         </nav>
         <div class="content">
-            <h4>Hi, My name is</h4>
-            <h1>Nokubonga <span>Ngema</span></h1>
-            <h3>I am a Software Developer.</h3>
-            <div class="newsletter">
-                <form>
-                    <input type="email" name="email" id="mail" placeholder="Enter Your Email">
-                    <input type="submit" name="submit" value="Let's Start">
-                </form>
-            </div>
+            <h4 class="fade-in-up">Hi, My name is</h4>
+            <h1 class="typing-text">Nokubonga <span class="highlight">Ngema</span></h1>
+            <h3 class="fade-in-up">I am a <span class="typing-profession">Software Developer</span>.</h3>
         </div>
     </div>
     <!--about section start here-->
     <section id="about" class= "about">
+        <!-- Animated Background Elements -->
+        <div class="section-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
       <div class="main">
         <img src="assets/Noxie.jpeg" class="about-image">
         <div class="about-text">
             <h2>About Me</h2>
-            <h5>Junior Software <span>Developer</span></h5>
-            <p>I'm a passionate junior developer currently honing my skills at the Wethinkcode Johannesburg campus. 
-                With a love for problem-solving and a knack for coding,
-                I dive headfirst into the world of technology, constantly seeking to learn and grow.
-                Proficient in Python, Java, HTML, CSS, and JavaScript, I thrive on solving challenges and crafting innovative solutions. 
-                With a track record of tackling diverse projects and a dedication to excellence,
-                I bring not just technical skills but also enthusiasm and adaptability to the table.
-                Let's connect and turn ideas into reality!</p>
+            <h5>Software <span>Developer</span></h5>
+            <p>Hi, I'm Nokubonga Ngema — a passionate software developer and lifelong learner driven by curiosity, creativity, and purpose. I enjoy turning ideas into real, impactful solutions that make people's lives easier.</p>
+            <p>I studied Software Development at WeThinkCode_ and have worked on projects ranging from web and mobile apps to automation tools using Flutter, React, Firebase, and ASP.NET. I also mentor aspiring developers, especially women in tech.</p>
+            <p>Outside of coding, I enjoy hiking, gaming, and finding balance. I'm passionate about health, continuous learning, and using tech to make a positive difference.</p>
             <button type="button" onclick="location.href='mailto:nokubongangema8@gmail.com'">Let's Talk</button>
         </div>
      </div>
@@ -62,10 +83,39 @@
     
     <!--Skills section start here-->
     <section id="skills" class="skills">
+        <!-- Animated Background Elements -->
+        <div class="section-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+                <div class="shape shape-6"></div>
+            </div>
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
         <div class="skills-container">
+            <!-- Advanced Design Elements -->
+            <div class="design-elements">
+                <div class="morphing-shape morph-1"></div>
+                <div class="morphing-shape morph-2"></div>
+                <div class="morphing-shape morph-3"></div>
+                <div class="geometric-pattern geo-1"></div>
+                <div class="geometric-pattern geo-2"></div>
+                <div class="geometric-pattern geo-3"></div>
+            </div>
+            
             <div class="skills-title">
-                <h2>My <span>Skills</span></h2>
-                <p>Here are the technologies and tools I work with</p>
+                <h2 class="title-animation">My <span class="gradient-text">Skills</span></h2>
+                <p class="subtitle-animation">Here are the technologies and tools I work with</p>
+                <div class="skills-description">
+                    <p>With a strong foundation in both frontend and backend development, I specialize in creating full-stack applications that are both functional and user-friendly. My experience spans from building responsive web interfaces to developing cross-platform mobile applications.</p>
+                    <p>I'm passionate about clean code, best practices, and continuous learning. Whether it's debugging complex issues or architecting scalable solutions, I approach every challenge with enthusiasm and attention to detail.</p>
+                </div>
             </div>
             <div class="skills-grid">
                 <!-- Most Important Skills (Always Visible) -->
@@ -108,7 +158,7 @@
             <div class="see-more-container">
                 <button class="see-more-btn" id="see-more-btn">See More Skills</button>
             </div>
-            
+
             <!-- Additional Skills Container (Outside main grid) -->
             <div class="additional-skills" id="additional-skills" style="display: none;">
                 <div class="skill-card">
@@ -271,10 +321,42 @@
     
     <!--Projects section start here-->
     <section id="projects" class="projects">
+        <!-- Animated Background Elements -->
+        <div class="section-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-7"></div>
+                <div class="shape shape-8"></div>
+                <div class="shape shape-9"></div>
+            </div>
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
         <div class="projects-container">
+            <!-- Creative Design Elements -->
+            <div class="creative-elements">
+                <div class="floating-card card-1"></div>
+                <div class="floating-card card-2"></div>
+                <div class="floating-card card-3"></div>
+                <div class="code-symbols">
+                    <div class="symbol symbol-1">&lt;/&gt;</div>
+                    <div class="symbol symbol-2">{ }</div>
+                    <div class="symbol symbol-3">[ ]</div>
+                    <div class="symbol symbol-4">( )</div>
+                </div>
+            </div>
+
             <div class="projects-title">
-                <h2>My <span>Projects</span></h2>
-                <p>Here are some of my recent projects showcasing my full-stack development skills</p>
+                <h2 class="title-animation">My <span class="gradient-text">Projects</span></h2>
+                <p class="subtitle-animation">Here are some of my recent projects showcasing my full-stack development skills</p>
+                <div class="projects-description">
+                    <p>Each project represents a unique challenge and learning opportunity. From full-stack web applications to mobile apps, I focus on creating solutions that are not only functional but also user-friendly and scalable.</p>
+                    <p>I believe in the power of clean code, proper documentation, and user-centered design. Every project is an opportunity to push boundaries and explore new technologies while delivering real value to users.</p>
+                </div>
             </div>
             <div class="projects-grid">
                 <!-- Project 1: Product Management Kiosk -->
@@ -432,10 +514,36 @@
     
     <!--Quiz section start here-->
     <section id="quiz" class="quiz">
+        <!-- Animated Background Elements -->
+        <div class="section-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-10"></div>
+                <div class="shape shape-11"></div>
+                <div class="shape shape-12"></div>
+            </div>
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
         <div class="quiz-container">
+            <!-- Interactive Design Elements -->
+            <div class="interactive-elements">
+                <div class="quiz-bubble bubble-1">?</div>
+                <div class="quiz-bubble bubble-2">!</div>
+                <div class="quiz-bubble bubble-3">💡</div>
+                <div class="quiz-bubble bubble-4">🎯</div>
+                <div class="puzzle-piece piece-1"></div>
+                <div class="puzzle-piece piece-2"></div>
+                <div class="puzzle-piece piece-3"></div>
+            </div>
+            
             <div class="quiz-title">
-                <h2>Get to Know <span>Nokubonga</span></h2>
-                <p>Take this fun quiz to learn more about me! Perfect for employers and recruiters 🎯</p>
+                <h2 class="title-animation">Get to Know <span class="gradient-text">Nokubonga</span></h2>
+                <p class="subtitle-animation">Take this fun quiz to learn more about me!</p>
             </div>
             
             <div class="quiz-content">
@@ -482,80 +590,18 @@
                             <!-- Fun facts will be populated by JavaScript -->
                         </div>
                         <button class="retake-quiz-btn" id="retake-quiz">Take Quiz Again</button>
-                    </div>
                 </div>
             </div>
         </div>
+    </div>
     </section>
     
-    <div class="service">
-        <div class="title">
-            <h2>My Skills</h2>
-        </div>
-        <div class="box">
-            <div class="card">
-                <i class="fa-solid fa-bars"></i>
-                <h5>Web Development</h5>
-                <div class="pra">
-                    <p>"Passionate about crafting seamless digital experiences through innovative web development solutions.
-                        Dedicated to leveraging cutting-edge technologies to bring ideas to life."
-                    </p>
-                    <p style="text-align: center;">
-                        <a class="button" href="#">Read more</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-user"></i>
-                <h5>Backend Development</h5>
-                <div class="pra">
-                    <p>"The unseen architect, building robust foundations with server-side logic 
-                        and database wizardry, ensuring every application stands on solid ground.Languages:Python And Java"
-                    </p>
-                    <p style="text-align: center;">
-                        <a class="button" href="#">Read more</a>
-
-                    </p>
-                </div>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-bars"></i>
-                <h5>Frontend Development</h5>
-                <div class="pra">
-                    <p>"Crafting digital landscapes with HTML, CSS, and JavaScript,
-                        where every pixel tells a story of interactivity and design.
-                        Shaping the digital world with a blend of creativity and code.
-                        I design interfaces that engage"
-
-                    </p>
-                    <p style="text-align: center;">
-                        <a class="button" href="#">Read more</a>
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
     <div class="contact-me">
         <p>
-            "Let's turn your website dream into a digital reality."
+            "Every project starts with a problem worth solving."
         </p>
-        <a  class= "button-two"href="mailto:nokubongangema8@gmail.com">Hire Me</a>
+        <a class="button-two" href="mailto:nokubongangema8@gmail.com">Hire Me</a>
     </div>
-    <footer>
-        <p>Nokubonga Ngema</p>
-        <p>For more information,Email:nokubongangema8@gmail.com</p>
-        <div class="socials">
-            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-            <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
-            <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
-            <a href="#"><ion-icon name="logo-google"></ion-icon></a>
-        </div>
-        <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
-        <p class="end">NS NGEMA</p>
-    </footer>
     
     <script>
         // Scroll-triggered animations
@@ -728,6 +774,12 @@
             const question = quizData[currentQuestion];
             questionText.textContent = question.question;
             
+            // Clear previous feedback
+            const feedbackContainer = document.querySelector('.answer-feedback');
+            if (feedbackContainer) {
+                feedbackContainer.style.display = 'none';
+            }
+            
             optionsContainer.innerHTML = '';
             question.options.forEach((option, index) => {
                 const optionBtn = document.createElement('button');
@@ -754,7 +806,52 @@
                 btn.classList.toggle('selected', index === optionIndex);
             });
             
+            // Show feedback
+            showAnswerFeedback(optionIndex);
+            
             updateNavigation();
+        }
+        
+        function showAnswerFeedback(selectedIndex) {
+            const currentQuiz = quizData[currentQuestion];
+            const correctIndex = currentQuiz.correct;
+            const isCorrect = selectedIndex === correctIndex;
+            
+            // Create feedback container if it doesn't exist
+            let feedbackContainer = document.querySelector('.answer-feedback');
+            if (!feedbackContainer) {
+                feedbackContainer = document.createElement('div');
+                feedbackContainer.className = 'answer-feedback';
+                document.querySelector('.question-container').appendChild(feedbackContainer);
+            }
+            
+            // Update feedback content
+            feedbackContainer.innerHTML = `
+                <div class="feedback-content ${isCorrect ? 'correct' : 'incorrect'}">
+                    <div class="feedback-icon">
+                        ${isCorrect ? '✅' : '❌'}
+                    </div>
+                    <div class="feedback-text">
+                        <p class="feedback-result">
+                            ${isCorrect ? 'Correct!' : 'Not quite right.'}
+                        </p>
+                        <p class="feedback-explanation">
+                            ${currentQuiz.explanation}
+                        </p>
+                    </div>
+                </div>
+            `;
+            
+            // Show feedback with animation
+            feedbackContainer.style.display = 'block';
+            feedbackContainer.style.opacity = '0';
+            feedbackContainer.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                feedbackContainer.style.transition = 'all 0.3s ease';
+                feedbackContainer.style.opacity = '1';
+                feedbackContainer.style.transform = 'translateY(0)';
+            }, 100);
         }
         
         function nextQuestion() {
@@ -843,6 +940,351 @@
             }
         `;
         document.head.appendChild(style);
+
+        // Enhanced Animation System
+        class AnimationController {
+            constructor() {
+                this.initScrollAnimations();
+                this.initParticleSystem();
+                this.initTypingAnimations();
+                this.initHoverEffects();
+            }
+
+            initScrollAnimations() {
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('animated');
+                        }
+                    });
+                }, observerOptions);
+
+                // Add scroll animation to elements
+                document.querySelectorAll('.card, .skill-card, .project-card, .about-text, .skills-title, .projects-title, .quiz-title, .about-image, .skills-grid, .projects-grid, .quiz-content').forEach(el => {
+                    el.classList.add('animate-on-scroll');
+                    observer.observe(el);
+                });
+            }
+
+            initParticleSystem() {
+                // Create additional dynamic particles
+                const particleContainer = document.querySelector('.particles');
+                if (particleContainer) {
+                    for (let i = 0; i < 5; i++) {
+                        const particle = document.createElement('div');
+                        particle.className = 'particle';
+                        particle.style.left = Math.random() * 100 + '%';
+                        particle.style.top = Math.random() * 100 + '%';
+                        particle.style.animationDelay = Math.random() * 20 + 's';
+                        particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                        particleContainer.appendChild(particle);
+                    }
+                }
+            }
+
+            initTypingAnimations() {
+                // Enhanced typing animation for profession
+                const professionElement = document.querySelector('.typing-profession');
+                if (professionElement) {
+                    const professions = ['Software Developer', 'Problem Solver', 'Code Enthusiast', 'Tech Innovator'];
+                    let currentIndex = 0;
+                    
+                    setInterval(() => {
+                        professionElement.textContent = professions[currentIndex];
+                        currentIndex = (currentIndex + 1) % professions.length;
+                    }, 4000);
+                }
+            }
+
+            initHoverEffects() {
+                // Enhanced hover effects for interactive elements
+                document.querySelectorAll('.btn, .card, .skill-card, .project-card').forEach(element => {
+                    element.addEventListener('mouseenter', () => {
+                        element.style.transform = 'translateY(-5px) scale(1.02)';
+                        element.style.transition = 'all 0.3s ease';
+                    });
+                    
+                    element.addEventListener('mouseleave', () => {
+                        element.style.transform = 'translateY(0) scale(1)';
+                    });
+                });
+
+                // Add interactive animations to design elements
+                this.initDesignInteractions();
+            }
+
+            initDesignInteractions() {
+                // Add click animations to morphing shapes
+                document.querySelectorAll('.morphing-shape').forEach(shape => {
+                    shape.addEventListener('click', () => {
+                        shape.style.animation = 'none';
+                        shape.offsetHeight; // Trigger reflow
+                        shape.style.animation = 'morphing 2s ease-in-out';
+                    });
+                });
+
+                // Add hover effects to geometric patterns
+                document.querySelectorAll('.geometric-pattern').forEach(pattern => {
+                    pattern.addEventListener('mouseenter', () => {
+                        pattern.style.animationDuration = '2s';
+                        pattern.style.opacity = '1';
+                    });
+                    
+                    pattern.addEventListener('mouseleave', () => {
+                        pattern.style.animationDuration = '12s';
+                        pattern.style.opacity = '0.3';
+                    });
+                });
+
+                // Add interactive code symbols
+                document.querySelectorAll('.symbol').forEach(symbol => {
+                    symbol.addEventListener('click', () => {
+                        symbol.style.animation = 'none';
+                        symbol.offsetHeight;
+                        symbol.style.animation = 'symbolFloat 1s ease-in-out';
+                    });
+                });
+
+                // Add quiz bubble interactions
+                document.querySelectorAll('.quiz-bubble').forEach(bubble => {
+                    bubble.addEventListener('click', () => {
+                        bubble.style.animation = 'none';
+                        bubble.offsetHeight;
+                        bubble.style.animation = 'bubbleFloat 1s ease-in-out';
+                    });
+                });
+            }
+        }
+
+        // Initialize animations when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new AnimationController();
+            initMobileMenu();
+            initMouseEffects();
+        });
+
+        // Mobile Menu Functionality
+        function initMobileMenu() {
+            const navToggle = document.getElementById('nav-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            // Toggle mobile menu
+            navToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+
+            // Close menu when clicking on a link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    navToggle.classList.remove('active');
+                });
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
+                    navMenu.classList.remove('active');
+                    navToggle.classList.remove('active');
+                }
+            });
+        }
+
+        // Add dynamic circle generation (reduced frequency)
+        function createDynamicCircles() {
+            const circlesContainer = document.querySelector('.floating-circles');
+            if (circlesContainer && circlesContainer.children.length < 5) { // Limit total circles
+                const circle = document.createElement('div');
+                circle.className = `circle circle-dynamic`;
+                circle.style.width = (Math.random() * 40 + 30) + 'px';
+                circle.style.height = circle.style.width;
+                circle.style.left = Math.random() * 100 + '%';
+                circle.style.top = Math.random() * 100 + '%';
+                circle.style.animationDelay = Math.random() * 20 + 's';
+                circle.style.animationDuration = (Math.random() * 10 + 15) + 's';
+                circlesContainer.appendChild(circle);
+            }
+        }
+
+        // Create dynamic circles every 15 seconds (less frequent)
+        setInterval(createDynamicCircles, 15000);
+
+        // Mouse Effects System
+        function initMouseEffects() {
+            // Create floating particles that follow mouse
+            const particles = [];
+            const particleCount = 15;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'mouse-particle';
+                particle.style.position = 'fixed';
+                particle.style.width = '4px';
+                particle.style.height = '4px';
+                particle.style.background = `hsl(${Math.random() * 60 + 300}, 100%, 60%)`;
+                particle.style.borderRadius = '50%';
+                particle.style.pointerEvents = 'none';
+                particle.style.zIndex = '1000';
+                particle.style.opacity = '0';
+                document.body.appendChild(particle);
+                particles.push(particle);
+            }
+
+            let mouseX = 0, mouseY = 0;
+            let targetX = 0, targetY = 0;
+
+            // Mouse move event
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+                
+                // Create new particle at mouse position
+                createMouseParticle(mouseX, mouseY);
+            });
+
+            // Create particle at mouse position
+            function createMouseParticle(x, y) {
+                const particle = document.createElement('div');
+                particle.className = 'mouse-particle-new';
+                particle.style.position = 'fixed';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+                particle.style.width = '6px';
+                particle.style.height = '6px';
+                particle.style.background = `hsl(${Math.random() * 60 + 300}, 100%, 60%)`;
+                particle.style.borderRadius = '50%';
+                particle.style.pointerEvents = 'none';
+                particle.style.zIndex = '1000';
+                particle.style.opacity = '0.8';
+                particle.style.transform = 'translate(-50%, -50%)';
+                document.body.appendChild(particle);
+
+                // Animate particle
+                let opacity = 0.8;
+                let scale = 1;
+                let yPos = 0;
+                
+                const animate = () => {
+                    opacity -= 0.02;
+                    scale += 0.05;
+                    yPos -= 2;
+                    
+                    particle.style.opacity = opacity;
+                    particle.style.transform = `translate(-50%, -50%) scale(${scale}) translateY(${yPos}px)`;
+                    
+                    if (opacity > 0) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        particle.remove();
+                    }
+                };
+                animate();
+            }
+
+            // Animate existing particles
+            function animateParticles() {
+                particles.forEach((particle, index) => {
+                    const speed = 0.02 + (index * 0.001);
+                    targetX += (mouseX - targetX) * speed;
+                    targetY += (mouseY - targetY) * speed;
+                    
+                    const distance = Math.sqrt((targetX - mouseX) ** 2 + (targetY - mouseY) ** 2);
+                    const opacity = Math.max(0, 1 - distance / 200);
+                    
+                    particle.style.left = targetX + (Math.random() - 0.5) * 20 + 'px';
+                    particle.style.top = targetY + (Math.random() - 0.5) * 20 + 'px';
+                    particle.style.opacity = opacity;
+                });
+                
+                requestAnimationFrame(animateParticles);
+            }
+            animateParticles();
+
+            // Create mouse trail effect
+            const trail = [];
+            const trailLength = 8;
+            
+            for (let i = 0; i < trailLength; i++) {
+                const trailDot = document.createElement('div');
+                trailDot.className = 'mouse-trail';
+                trailDot.style.position = 'fixed';
+                trailDot.style.width = '8px';
+                trailDot.style.height = '8px';
+                trailDot.style.background = `linear-gradient(45deg, #f9004d, #00ffff)`;
+                trailDot.style.borderRadius = '50%';
+                trailDot.style.pointerEvents = 'none';
+                trailDot.style.zIndex = '999';
+                trailDot.style.opacity = '0';
+                trailDot.style.transform = 'translate(-50%, -50%)';
+                document.body.appendChild(trailDot);
+                trail.push(trailDot);
+            }
+
+            let trailX = 0, trailY = 0;
+            let trailIndex = 0;
+
+            // Update trail on mouse move
+            document.addEventListener('mousemove', (e) => {
+                trailX = e.clientX;
+                trailY = e.clientY;
+                
+                // Update trail dots with delay
+                trail.forEach((dot, index) => {
+                    setTimeout(() => {
+                        dot.style.left = trailX + 'px';
+                        dot.style.top = trailY + 'px';
+                        dot.style.opacity = (trailLength - index) / trailLength * 0.6;
+                    }, index * 50);
+                });
+            });
+
+            // Create ripple effect on click
+            document.addEventListener('click', (e) => {
+                createRipple(e.clientX, e.clientY);
+            });
+
+            function createRipple(x, y) {
+                const ripple = document.createElement('div');
+                ripple.style.position = 'fixed';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.width = '0';
+                ripple.style.height = '0';
+                ripple.style.border = '2px solid rgba(249, 0, 77, 0.6)';
+                ripple.style.borderRadius = '50%';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.zIndex = '1001';
+                ripple.style.transform = 'translate(-50%, -50%)';
+                document.body.appendChild(ripple);
+
+                let size = 0;
+                let opacity = 0.6;
+                
+                const animate = () => {
+                    size += 3;
+                    opacity -= 0.02;
+                    
+                    ripple.style.width = size + 'px';
+                    ripple.style.height = size + 'px';
+                    ripple.style.opacity = opacity;
+                    
+                    if (opacity > 0) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        ripple.remove();
+                    }
+                };
+                animate();
+            }
+        }
+
     </script>
 </body>
 </html>
